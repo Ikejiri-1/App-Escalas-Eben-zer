@@ -1,0 +1,22 @@
+.header {
+  grid-area: header;
+  background-color: var(--green-ebenezer);
+  padding: 2em;
+}
+.container {
+  display: flex;
+  justify-content: space-around;
+  margin: 0 auto;
+  text-align: center;
+  align-items: center;
+}
+.menu {
+  display: flex;
+  gap: 1em;
+  list-style: none;
+  cursor: pointer;
+}
+.logo {
+  width: 250px;
+  height: 100px;
+}
