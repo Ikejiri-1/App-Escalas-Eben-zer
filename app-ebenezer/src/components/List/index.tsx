@@ -8,9 +8,9 @@ interface ListProps {
 export const List = ({ buttons, className }: ListProps) => {
   return (
     <ul className={className}>
-      {buttons.map((button) => (
+      {buttons.map((button, index) => (
         <>
-          <ListItem key={button}>{button}</ListItem>
+          <ListItem key={index}>{button}</ListItem>
           <hr />
         </>
       ))}

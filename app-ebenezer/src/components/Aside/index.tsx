@@ -1,7 +1,7 @@
 import { List } from "../List";
 import styles from "./aside.module.css";
 
-const BUTTONS_ASIDE = ["Início", "Escalas", "Montar Escalas"];
+const BUTTONS_ASIDE = ["Início", "Escalas", "Cifras", "Montar Escalas"];
 export const Aside = () => {
   return (
     <aside className={styles.aside}>
