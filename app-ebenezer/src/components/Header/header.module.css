@@ -10,12 +10,6 @@
   text-align: center;
   align-items: center;
 }
-.menu {
-  display: flex;
-  gap: 1em;
-  list-style: none;
-  cursor: pointer;
-}
 .logo {
   width: 250px;
   height: 100px;

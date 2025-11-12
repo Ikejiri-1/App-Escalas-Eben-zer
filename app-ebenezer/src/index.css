@@ -1,5 +1,6 @@
 :root {
   --green-ebenezer: #015b41;
+  --white: #fff;
 }
 * {
   margin: 0;
@@ -14,4 +15,7 @@ body {
     "header header header"
     "aside main main"
     "footer footer footer";
+}
+ul {
+  list-style: none;
 }
