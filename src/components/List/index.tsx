@@ -1,7 +1,8 @@
+import { Link } from "react-router-dom";
 import { ListItem } from "../ListItem";
 
 interface ListProps {
-  buttons: string[];
+  buttons: { label: string; path: string }[];
   className?: string;
 }
 
@@ -10,7 +11,9 @@ export const List = ({ buttons, className }: ListProps) => {
     <ul className={className}>
       {buttons.map((button, index) => (
         <>
-          <ListItem key={index}>{button}</ListItem>
+          <ListItem key={index}>
+            <Link to={button.path}>{button.label}</Link>
+          </ListItem>
           <hr />
         </>
       ))}
